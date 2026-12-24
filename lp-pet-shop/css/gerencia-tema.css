@@ -1,0 +1,25 @@
+:root {
+  --letra: 'Rubik', system-ui, sans-serif;
+  --letra-marca: 'Bagel Fat One', system-ui, sans-serif;
+  --marca: #0A173C;
+  --marca-tinta: #FFF7EC;
+  --marca-no-claro: #0A173C;
+  --luz: #FF9A5C;
+  --luz-tinta: #0A173C;
+  --acao: #B4471A;
+  --acao-tinta: #FFFFFF;
+  --fundo: #DDF0F8;
+  --papel: #FFFFFF;
+  --tinta: #0A173C;
+  --tinta-2: #505F86;
+  --linha: #D3E3EC;
+  --linha-f: #7C8CAB;
+  --ruim: #A3192B;
+  --barra: #DF692D;
+  --barra-fraca: #F1BE9F;
+  --realce: #FFD9A8;
+  --realce-tinta: #0A173C;
+  --foco: #B4471A;
+  --raio: 14px;
+  --raio-g: 20px;
+}

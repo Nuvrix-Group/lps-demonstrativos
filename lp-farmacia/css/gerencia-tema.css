@@ -1,0 +1,26 @@
+:root {
+  --letra: 'Gabarito', system-ui, sans-serif;
+  --letra-marca: 'Gabarito', system-ui, sans-serif;
+  --peso-marca: 800;
+  --marca: #053B2B;
+  --marca-tinta: #E4F4EB;
+  --marca-no-claro: #053B2B;
+  --luz: #3FE79B;
+  --luz-tinta: #053B2B;
+  --acao: #0A6B45;
+  --acao-tinta: #FFFFFF;
+  --fundo: #E4F4EB;
+  --papel: #FFFFFF;
+  --tinta: #053B2B;
+  --tinta-2: #466659;
+  --linha: #D3E7DC;
+  --linha-f: #73927F;
+  --ruim: #A8181F;
+  --barra: #12A560;
+  --barra-fraca: #A5D9BF;
+  --realce: #BFF0D7;
+  --realce-tinta: #053B2B;
+  --foco: #0A6B45;
+  --raio: 6px;
+  --raio-g: 8px;
+}

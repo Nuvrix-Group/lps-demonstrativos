@@ -15,5 +15,5 @@ Página de demonstração de uma loja de suplementos. HTML, CSS e JS puros, sem 
 - `gerencia.html`, pelo link "Área da loja" no rodapé. Gerente vê tudo; funcionário responde clientes e cuida dos produtos, sem mudar preço.
 - Os produtos vêm da própria `index.html`. O que a gerência muda fica guardado no aparelho (localStorage) e o `js/loja.js` aplica na página do cliente. O número do WhatsApp da loja também se põe ali, na aba Loja.
 - Para uma loja de verdade faltam banco de dados (a mudança valer em todos os aparelhos) e senha para entrar.
-- `js/loja.js`, `js/gerencia.js` e `css/gerencia.css` são iguais nos quatro sites de loja. O que é desta loja está em `js/gerencia-dados.js` e `css/gerencia-tema.css`.
+- `js/loja.js`, `js/gerencia.js` e `css/gerencia.css` são iguais em todos os sites de loja. O que é desta loja está em `js/gerencia-dados.js` e `css/gerencia-tema.css`.
 - "Voltar tudo ao início", na aba Loja, apaga as mudanças do aparelho.

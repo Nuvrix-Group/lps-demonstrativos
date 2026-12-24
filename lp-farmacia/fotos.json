@@ -1,0 +1,60 @@
+{
+  "fonte": "Unsplash (https://unsplash.com/license). Endereço: https://images.unsplash.com/photo-<id>",
+  "fotos": [
+    {
+      "id": "1609840113564-ab4aba4956c4",
+      "autor": "@diana_pole",
+      "onde": "abertura, centro da cruz"
+    },
+    {
+      "id": "1520013573795-38516d2661e4",
+      "autor": "@alexpadurariu",
+      "onde": "Escova de dente 01"
+    },
+    {
+      "id": "1585207693488-a903901c1274",
+      "autor": "@markusspiske",
+      "onde": "Termômetro 01"
+    },
+    {
+      "id": "1597931752949-98c74b5b159f",
+      "autor": "@sincerelymedia",
+      "onde": "Hidratante 01"
+    },
+    {
+      "id": "1771535626784-7de36a960c1a",
+      "autor": "@arny231104",
+      "onde": "Sabonete líquido 01"
+    },
+    {
+      "id": "1764312270936-adb508140a6d",
+      "autor": "@embracecomfort",
+      "onde": "Absorvente 01"
+    },
+    {
+      "id": "1615486511484-92e172cc4fe0",
+      "autor": "@mockupgraphics",
+      "onde": "Medidor de pressão 01"
+    },
+    {
+      "id": "1519583916722-289d542b19a7",
+      "autor": "@sharonmccutcheon",
+      "onde": "Haste flexível 01"
+    },
+    {
+      "id": "1597440658768-f3ffdf64223c",
+      "autor": "@pamslens",
+      "onde": "Máscara 01"
+    },
+    {
+      "id": "1607006344380-b6775a0824a7",
+      "autor": "@sincerelymedia",
+      "onde": "Sabonete 01"
+    },
+    {
+      "id": "1532120308961-b163b7ae0791",
+      "autor": "@pawel_czerwinski",
+      "onde": "Escova de dente 02"
+    }
+  ]
+}
