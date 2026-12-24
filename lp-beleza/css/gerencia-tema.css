@@ -1,0 +1,26 @@
+:root {
+  --letra: 'Figtree', system-ui, sans-serif;
+  --letra-marca: 'Fahkwang', sans-serif;
+  --peso-marca: 700;
+  --marca: #2A0808;
+  --marca-tinta: #FCEBE9;
+  --marca-no-claro: #C4201C;
+  --luz: #FF8A80;
+  --luz-tinta: #2A0808;
+  --acao: #C4201C;
+  --acao-tinta: #FFFFFF;
+  --fundo: #F9E4E1;
+  --papel: #FFFFFF;
+  --tinta: #2A0808;
+  --tinta-2: #704B4A;
+  --linha: #F1D9D6;
+  --linha-f: #A47E7C;
+  --ruim: #8E1230;
+  --barra: #C4201C;
+  --barra-fraca: #EDB2AC;
+  --realce: #FFD0CA;
+  --realce-tinta: #2A0808;
+  --foco: #8E1230;
+  --raio: 0px;
+  --raio-g: 0px;
+}

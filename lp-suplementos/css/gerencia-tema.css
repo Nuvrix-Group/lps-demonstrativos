@@ -1,0 +1,32 @@
+@font-face { font-family: 'Big Shoulders Display'; src: url(../fonts/big-shoulders-display-latin.woff2) format('woff2'); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: Archivo; src: url(../fonts/archivo-latin.woff2) format('woff2'); font-weight: 100 900; font-display: swap; }
+:root {
+  --letra: Archivo, system-ui, sans-serif;
+  --letra-marca: 'Big Shoulders Display', sans-serif;
+  --peso-marca: 900;
+  --caixa-marca: uppercase;
+  --letra-numero: 'Big Shoulders Display', sans-serif;
+  --marca: #151515;
+  --marca-tinta: #EFF0EE;
+  --marca-no-claro: #151515;
+  --luz: #F2B705;
+  --luz-tinta: #151515;
+  --acao: #1D4DB3;
+  --acao-tinta: #FFFFFF;
+  --fundo: #DFE1DF;
+  --papel: #F7F8F6;
+  --tinta: #151515;
+  --tinta-2: #50544F;
+  --linha: #CDD0CC;
+  --linha-f: #787D77;
+  --ruim: #B01A13;
+  --barra: #D0241C;
+  --barra-fraca: #A9AEA8;
+  --realce: #F2B705;
+  --realce-tinta: #151515;
+  --foco: #1D4DB3;
+  --raio: 4px;
+  --raio-g: 6px;
+}
+/* o pote aparece inteiro na lista e na janela */
+#app .item img, .janela .foto img { object-fit: contain; padding: 3px; }

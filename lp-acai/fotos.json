@@ -1,0 +1,19 @@
+{
+  "fonte": "Unsplash (licença Unsplash). Trocar pelas fotos da própria loja quando o site for contratado.",
+  "endereco": "https://images.unsplash.com/photo-<id>",
+  "fotos": [
+    { "id": "1718810125230-e8e2271354f5", "autor": "@zachccamp", "uso": "Abertura (o amarelo da página, #FEE037, foi medido nela)" },
+    { "id": "1654923064926-be7e64267a31", "autor": "@shootdelicious", "uso": "Açaí 01" },
+    { "id": "1590288488147-f46142daf112", "autor": "@mitchellf0x", "uso": "Açaí 02" },
+    { "id": "1533324050617-905a80c167eb", "autor": "@alexischloe", "uso": "Açaí 03" },
+    { "id": "1684403731883-67a71a793d2d", "autor": "@sarayra", "uso": "Açaí 04" },
+    { "id": "1709139068234-f83a548f3bec", "autor": "@sarayra", "uso": "Açaí 05" },
+    { "id": "1705103654884-cbd03d95761a", "autor": "@orissahumes", "uso": "Sorvete 01" },
+    { "id": "1534706936160-d5ee67737249", "autor": "@ninjason", "uso": "Sorvete 02" },
+    { "id": "1497034825429-c343d7c6a68f", "autor": "@sadswim", "uso": "Sorvete 03" },
+    { "id": "1783803522392-cc9503471c7d", "autor": "@slj1969", "uso": "Sorvete 04" },
+    { "id": "1633933037611-f26e54366832", "autor": "@kekse_und_ich", "uso": "Picolé 01" },
+    { "id": "1622887499962-15021674729d", "autor": "@bartoshevicz", "uso": "Picolé 02" },
+    { "id": "1505394033641-40c6ad1178d7", "autor": "@artic_studios", "uso": "Picolé 03" }
+  ]
+}

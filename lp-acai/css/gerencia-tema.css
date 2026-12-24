@@ -1,0 +1,25 @@
+:root {
+  --letra: 'Onest', system-ui, sans-serif;
+  --letra-marca: 'Shrikhand', serif;
+  --marca: #2B0A33;
+  --marca-tinta: #FFF6D6;
+  --marca-no-claro: #2B0A33;
+  --luz: #FFDF33;
+  --luz-tinta: #2B0A33;
+  --acao: #6E1C73;
+  --acao-tinta: #FFFFFF;
+  --fundo: #F6F0F7;
+  --papel: #FFFFFF;
+  --tinta: #2B0A33;
+  --tinta-2: #6A5070;
+  --linha: #E8DDEA;
+  --linha-f: #97809C;
+  --ruim: #A8181F;
+  --barra: #6E1C73;
+  --barra-fraca: #CDB3D1;
+  --realce: #FFE96B;
+  --realce-tinta: #2B0A33;
+  --foco: #6E1C73;
+  --raio: 12px;
+  --raio-g: 18px;
+}

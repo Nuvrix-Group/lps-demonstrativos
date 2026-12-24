@@ -1,0 +1,25 @@
+:root {
+  --letra: 'Albert Sans', system-ui, sans-serif;
+  --letra-marca: 'Belleza', sans-serif;
+  --marca: #14235E;
+  --marca-tinta: #EDF0F4;
+  --marca-no-claro: #14235E;
+  --luz: #BFD0FF;
+  --luz-tinta: #0B1430;
+  --acao: #14235E;
+  --acao-tinta: #FFFFFF;
+  --fundo: #EDF0F4;
+  --papel: #FFFFFF;
+  --tinta: #0B1430;
+  --tinta-2: #515B78;
+  --linha: #DCE1EA;
+  --linha-f: #7E89A6;
+  --ruim: #A3192B;
+  --barra: #2A46B0;
+  --barra-fraca: #B9C4E4;
+  --realce: #DCE5FF;
+  --realce-tinta: #0B1430;
+  --foco: #2A46B0;
+  --raio: 2px;
+  --raio-g: 2px;
+}

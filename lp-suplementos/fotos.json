@@ -1,0 +1,18 @@
+{
+  "origem": "Renders próprios, modelados por script e renderizados no Blender 5.2 (Cycles) para este projeto",
+  "licenca": "Sem licença de terceiros. Nenhuma marca, selo ou foto de banco.",
+  "imagens": [
+    { "arquivo": "abertura-celular", "mostra": "whey 1,8 kg, coqueteleira preta, pré-treino 600 g, vitamina e creatina 300 g", "onde": "abertura, até 699 px" },
+    { "arquivo": "abertura-larga", "mostra": "whey 1,8 kg, coqueteleira preta, whey 900 g, pré-treino 600 g, creatina 600 g e vitamina 60 cápsulas", "onde": "abertura, a partir de 700 px" },
+    { "arquivo": "whey-g", "mostra": "pote de whey 1,8 kg", "onde": "Whey 01" },
+    { "arquivo": "whey-m", "mostra": "pote de whey 900 g", "onde": "Whey 02" },
+    { "arquivo": "creatina-g", "mostra": "pote de creatina 600 g", "onde": "Creatina 01" },
+    { "arquivo": "creatina-p", "mostra": "pote de creatina 300 g", "onde": "Creatina 02" },
+    { "arquivo": "pre-g", "mostra": "pote de pré-treino 600 g", "onde": "Pré-treino 01" },
+    { "arquivo": "pre", "mostra": "pote de pré-treino 300 g", "onde": "Pré-treino 02" },
+    { "arquivo": "vit-g", "mostra": "frasco de vitamina, 120 cápsulas", "onde": "Vitamina 01" },
+    { "arquivo": "vit-p", "mostra": "frasco de vitamina, 60 cápsulas", "onde": "Vitamina 02" },
+    { "arquivo": "coq-preta", "mostra": "coqueteleira preta de 700 ml", "onde": "Coqueteleira 01" },
+    { "arquivo": "coq-branca", "mostra": "coqueteleira branca de 700 ml", "onde": "Coqueteleira 02" }
+  ]
+}
