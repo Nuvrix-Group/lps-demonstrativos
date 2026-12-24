@@ -1,5 +1,7 @@
 # LP Joias
 
+**[Abrir o site](https://nuvrix-group.github.io/lps-demonstrativos/lp-joias/)** · [Área da loja](https://nuvrix-group.github.io/lps-demonstrativos/lp-joias/gerencia.html)
+
 Site de demonstração de uma joalheria, em uma página. HTML, CSS e JavaScript puros: sirva a pasta (a área da loja não abre com dois cliques no arquivo).
 
 - **Ideia**: o dourado das peças é o único dourado da página. Quem faz a peça brilhar é o azul de safira ao lado. Os cantos cortados dos botões repetem a pedra retangular da marca.

@@ -1,5 +1,7 @@
 # LP Beleza
 
+**[Abrir o site](https://nuvrix-group.github.io/lps-demonstrativos/lp-beleza/)** · [Área da loja](https://nuvrix-group.github.io/lps-demonstrativos/lp-beleza/gerencia.html)
+
 Página de demonstração de uma loja de beleza. HTML, CSS e JS puros, sem dependência e sem build: abra `index.html` por um servidor local.
 
 **Ideia.** Blocos de cor cheia, encostados. Cada bloco da vitrine tem a cor do fundo da própria foto, e a borda da foto some nela.

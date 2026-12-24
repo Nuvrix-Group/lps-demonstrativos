@@ -1,5 +1,7 @@
 # LP Açaí
 
+**[Abrir o site](https://nuvrix-group.github.io/lps-demonstrativos/lp-acai/)** · [Área da loja](https://nuvrix-group.github.io/lps-demonstrativos/lp-acai/gerencia.html)
+
 Página única em HTML, CSS e JS puros. Abra `index.html` ou sirva a pasta em qualquer servidor estático.
 
 **Ideia.** Amarelo cheio com o roxo do açaí por cima. O amarelo da página é o mesmo da foto da abertura,

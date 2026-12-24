@@ -1,5 +1,7 @@
 # LP Suplementos
 
+**[Abrir o site](https://nuvrix-group.github.io/lps-demonstrativos/lp-suplementos/)** · [Área da loja](https://nuvrix-group.github.io/lps-demonstrativos/lp-suplementos/gerencia.html)
+
 Página de demonstração de uma loja de suplementos. HTML, CSS e JS puros, sem instalação: abra `index.html` em um servidor local.
 
 - **Ideia**: o mundo das anilhas. Concreto claro, borracha preta e uma cor de anilha por tipo de produto, na tampa do pote, no fio da prateleira e no filtro.

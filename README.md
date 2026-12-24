@@ -1,15 +1,17 @@
 # LPs demonstrativas
 
+## Abrir os sites
+
+| Site | Página do cliente | Área da loja |
+|---|---|---|
+| **LP Joias** | [Abrir o site](https://nuvrix-group.github.io/lps-demonstrativos/lp-joias/) | [Abrir a área da loja](https://nuvrix-group.github.io/lps-demonstrativos/lp-joias/gerencia.html) |
+| **LP Açaí** | [Abrir o site](https://nuvrix-group.github.io/lps-demonstrativos/lp-acai/) | [Abrir a área da loja](https://nuvrix-group.github.io/lps-demonstrativos/lp-acai/gerencia.html) |
+| **LP Suplementos** | [Abrir o site](https://nuvrix-group.github.io/lps-demonstrativos/lp-suplementos/) | [Abrir a área da loja](https://nuvrix-group.github.io/lps-demonstrativos/lp-suplementos/gerencia.html) |
+| **LP Beleza** | [Abrir o site](https://nuvrix-group.github.io/lps-demonstrativos/lp-beleza/) | [Abrir a área da loja](https://nuvrix-group.github.io/lps-demonstrativos/lp-beleza/gerencia.html) |
+
 > **Uso reservado.** Este código é da Nuvrix Group. Só a Nuvrix Group e as pessoas que fazem parte dela podem usar. Copiar, modificar, publicar ou vender, inteiro ou em parte, exige autorização por escrito. Veja a [LICENSE](LICENSE).
 
-Quatro sites de demonstração para mostrar a lojas. Cada pasta é um site completo.
-
-| Pasta | Site |
-|---|---|
-| [`lp-acai`](lp-acai) | LP Açaí |
-| [`lp-joias`](lp-joias) | LP Joias |
-| [`lp-suplementos`](lp-suplementos) | LP Suplementos |
-| [`lp-beleza`](lp-beleza) | LP Beleza |
+Quatro sites de demonstração para mostrar a lojas. Cada pasta é um site completo: [`lp-joias`](lp-joias), [`lp-acai`](lp-acai), [`lp-suplementos`](lp-suplementos), [`lp-beleza`](lp-beleza).
 
 Cada site tem duas partes:
 
