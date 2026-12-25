@@ -1,36 +1,26 @@
 # LPs demonstrativas
 
-## Abrir os sites
+São seis sites de exemplo que a Nuvrix Group usa para mostrar a donos de loja como o site deles pode ficar.
 
-| Site | Página do cliente | Área da loja |
-|---|---|---|
-| **LP Joias** | [Abrir o site](https://nuvrix-group.github.io/lps-demonstrativos/lp-joias/) | [Abrir a área da loja](https://nuvrix-group.github.io/lps-demonstrativos/lp-joias/gerencia.html) |
-| **LP Açaí** | [Abrir o site](https://nuvrix-group.github.io/lps-demonstrativos/lp-acai/) | [Abrir a área da loja](https://nuvrix-group.github.io/lps-demonstrativos/lp-acai/gerencia.html) |
-| **LP Suplementos** | [Abrir o site](https://nuvrix-group.github.io/lps-demonstrativos/lp-suplementos/) | [Abrir a área da loja](https://nuvrix-group.github.io/lps-demonstrativos/lp-suplementos/gerencia.html) |
-| **LP Beleza** | [Abrir o site](https://nuvrix-group.github.io/lps-demonstrativos/lp-beleza/) | [Abrir a área da loja](https://nuvrix-group.github.io/lps-demonstrativos/lp-beleza/gerencia.html) |
-| **LP Farmácia** | [Abrir o site](https://nuvrix-group.github.io/lps-demonstrativos/lp-farmacia/) | [Abrir a área da loja](https://nuvrix-group.github.io/lps-demonstrativos/lp-farmacia/gerencia.html) |
-| **LP Pet Shop** | [Abrir o site](https://nuvrix-group.github.io/lps-demonstrativos/lp-pet-shop/) | [Abrir a área da loja](https://nuvrix-group.github.io/lps-demonstrativos/lp-pet-shop/gerencia.html) |
+Cada um tem a página que o cliente vê e a área da loja, onde o gerente muda preço, foto e produto.
 
-> **Uso reservado.** Este código é da Nuvrix Group. Só a Nuvrix Group e as pessoas que fazem parte dela podem usar. Copiar, modificar, publicar ou vender, inteiro ou em parte, exige autorização por escrito. Veja a [LICENSE](LICENSE).
+- LP Joias: [site](https://nuvrix-group.github.io/lps-demonstrativos/lp-joias/) e [área da loja](https://nuvrix-group.github.io/lps-demonstrativos/lp-joias/gerencia.html)
+- LP Açaí: [site](https://nuvrix-group.github.io/lps-demonstrativos/lp-acai/) e [área da loja](https://nuvrix-group.github.io/lps-demonstrativos/lp-acai/gerencia.html)
+- LP Suplementos: [site](https://nuvrix-group.github.io/lps-demonstrativos/lp-suplementos/) e [área da loja](https://nuvrix-group.github.io/lps-demonstrativos/lp-suplementos/gerencia.html)
+- LP Beleza: [site](https://nuvrix-group.github.io/lps-demonstrativos/lp-beleza/) e [área da loja](https://nuvrix-group.github.io/lps-demonstrativos/lp-beleza/gerencia.html)
+- LP Farmácia: [site](https://nuvrix-group.github.io/lps-demonstrativos/lp-farmacia/) e [área da loja](https://nuvrix-group.github.io/lps-demonstrativos/lp-farmacia/gerencia.html)
+- LP Pet Shop: [site](https://nuvrix-group.github.io/lps-demonstrativos/lp-pet-shop/) e [área da loja](https://nuvrix-group.github.io/lps-demonstrativos/lp-pet-shop/gerencia.html)
 
-Seis sites de demonstração para mostrar a lojas. Cada pasta é um site completo: [`lp-joias`](lp-joias), [`lp-acai`](lp-acai), [`lp-suplementos`](lp-suplementos), [`lp-beleza`](lp-beleza), [`lp-farmacia`](lp-farmacia), [`lp-pet-shop`](lp-pet-shop).
+O funcionário também entra na área da loja, mas só responde clientes e cuida dos produtos. Preço é com o gerente.
 
-Cada site tem duas partes:
+## Para mexer no código
 
-- **Cliente** (`index.html`): abertura, produtos, localização e pedido pelo WhatsApp.
-- **Área da loja** (`gerencia.html`, link no rodapé): o gerente muda preço, produto, foto e aviso, vê o resumo do dia e as vantagens do site. O funcionário responde clientes e cuida dos produtos, sem mudar preço.
+Cada pasta é um site completo em HTML, CSS e JavaScript, sem nada para instalar. Rode `npx serve` aqui na pasta e abra o endereço que aparecer. A área da loja só funciona assim, com servidor.
 
-## Abrir no computador
-HTML, CSS e JavaScript puros, sem instalação. A área da loja precisa de um servidor local. Com o Node instalado, rode na pasta do repositório:
+Quando uma loja fechar, troque o "LP" pelo nome dela, ponha as fotos dela e o número do WhatsApp nos links. Falta também o banco de dados com senha: hoje o que se muda na área da loja fica só no aparelho de quem mudou.
 
-```
-npx serve
-```
+## Quem pode usar
 
-## Para uma loja de verdade
-- Trocar "LP Joias" pelo nome da loja e as fotos pelas da própria loja.
-- Pôr o número do WhatsApp da loja nos links.
-- Banco de dados e senha. Hoje as mudanças da área da loja ficam só no aparelho de quem mexeu.
+O código é da Nuvrix Group e só quem faz parte dela pode usar. Para copiar, mudar, publicar ou vender, precisa de autorização por escrito. Está tudo na [LICENSE](LICENSE).
 
-## Direitos
-© 2026 Nuvrix Group. Todos os direitos reservados. Os ícones Lucide, as fontes Archivo e Big Shoulders Display e as fotos do Unsplash são de outros autores e seguem as licenças deles ([`terceiros`](terceiros)).
+Os ícones Lucide, as fontes Archivo e Big Shoulders Display e as fotos do Unsplash são de outras pessoas. As licenças deles estão na pasta [`terceiros`](terceiros).
