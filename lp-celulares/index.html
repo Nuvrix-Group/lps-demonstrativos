@@ -1,0 +1,201 @@
+<!doctype html>
+<!-- © 2026 Nuvrix Group. Uso reservado: veja a LICENSE. -->
+<html data-loja="lp-celulares" lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>LP Celulares</title>
+<meta name="description" content="Celular, capinha, película, carregador e cabo. Troca de tela e de bateria. Peça pelo WhatsApp.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&amp;display=swap">
+<link rel="stylesheet" href="css/estilo.css">
+<link rel="preload" href="modelo/celular.bin" as="fetch" crossorigin>
+<link rel="preload" href="img/tela.webp" as="image">
+<script>document.documentElement.classList.add('js','com-3d')</script>
+<script src="js/loja.js" defer></script>
+<script src="js/celular3d.js" defer></script>
+<script src="js/site.js" defer></script>
+</head>
+<body>
+<a class="pular" href="#celulares">Pular para os celulares</a>
+
+<header class="topo">
+  <a class="marca" href="#inicio" aria-label="LP Celulares, início"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M8.2 1h7.6A3.2 3.2 0 0 1 19 4.2v15.6a3.2 3.2 0 0 1-3.2 3.2H8.2A3.2 3.2 0 0 1 5 19.8V4.2A3.2 3.2 0 0 1 8.2 1Zm.550 2.7a2.05 2.05 0 0 0 0 4.1h6.5a2.05 2.05 0 0 0 0-4.1h-6.5Z"/><g fill="currentColor"><circle cx="9" cy="5.75" r="1.05"/><circle cx="12" cy="5.75" r="1.05"/><circle cx="15" cy="5.75" r="1.05"/></g></svg></a>
+  <nav aria-label="Principal">
+    <a href="#celulares">Celulares</a>
+    <a href="#acessorios">Acessórios</a>
+    <a href="#conserto">Conserto</a>
+    <a class="so-largo" href="#localizacao">Localização</a>
+  </nav>
+</header>
+
+<main>
+  <section class="abertura escuro" id="inicio">
+    <div class="palco">
+      <canvas class="cena" data-cena="abertura" aria-hidden="true"></canvas>
+      <img class="reserva" src="img/abertura.webp" width="900" height="1300" alt="" loading="lazy" decoding="async">
+      <div class="nome">
+        <h1>LP Celulares</h1>
+        <p>Celular, capinha, película e carregador. Troca de tela e de bateria.</p>
+        <a class="botao claro grande" data-zap="Conversa" href="https://wa.me/?text=Ol%C3%A1!%20Vi%20o%20site%20e%20quero%20falar%20com%20a%20loja." target="_blank" rel="noopener"><span class="zap" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg></span><span>Chamar no WhatsApp</span></a>
+      </div>
+      <p class="fala">Moldura de metal.</p>
+      <p class="fala">Três câmeras atrás.</p>
+      <p class="fala"><span class="com-dedo">Gire com o dedo.</span><span class="com-mouse">Gire com o mouse.</span></p>
+    </div>
+  </section>
+
+  <section class="celulares" id="celulares" aria-labelledby="t-celulares">
+    <div class="cabeca"><h2 id="t-celulares">Celulares. <span>Escolha e peça pelo WhatsApp.</span></h2></div>
+    <div class="galeria" data-vitrine="Celulares" tabindex="0" role="group" aria-label="Celulares, role para o lado">
+        <article class="cartao celular" id="celular-01" data-produto="celular-01" data-tipo="Celular">
+          <div class="foto"><img data-foto src="img/celular-01-800.webp" srcset="img/celular-01-480.webp 480w, img/celular-01-800.webp 800w" sizes="(min-width: 1000px) 330px, (min-width: 600px) 300px, 74vw" width="800" height="860" alt="Celular azul de frente e de costas, com três câmeras" loading="lazy" decoding="async"></div>
+          <div class="ficha">
+            <h3 data-nome>Celular 01</h3>
+            <p data-detalhe>azul, com três câmeras</p>
+            <p class="preco" data-preco>R$ 00,00</p>
+            <a class="botao" data-zap data-msg="Olá! Quero {nome}: {detalhe}." aria-label="Pedir Celular 01 pelo WhatsApp" href="https://wa.me/?text=Ol%C3%A1!%20Quero%20Celular%2001%3A%20azul%2C%20com%20tr%C3%AAs%20c%C3%A2meras." target="_blank" rel="noopener"><span class="zap" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg></span><span>Pedir</span></a>
+          </div>
+        </article>
+        <article class="cartao celular" id="celular-02" data-produto="celular-02" data-tipo="Celular">
+          <div class="foto"><img data-foto src="img/celular-02-800.webp" srcset="img/celular-02-480.webp 480w, img/celular-02-800.webp 800w" sizes="(min-width: 1000px) 330px, (min-width: 600px) 300px, 74vw" width="800" height="860" alt="Celular rosa de frente e de costas, com duas câmeras" loading="lazy" decoding="async"></div>
+          <div class="ficha">
+            <h3 data-nome>Celular 02</h3>
+            <p data-detalhe>rosa, com duas câmeras</p>
+            <p class="preco" data-preco>R$ 00,00</p>
+            <a class="botao" data-zap data-msg="Olá! Quero {nome}: {detalhe}." aria-label="Pedir Celular 02 pelo WhatsApp" href="https://wa.me/?text=Ol%C3%A1!%20Quero%20Celular%2002%3A%20rosa%2C%20com%20duas%20c%C3%A2meras." target="_blank" rel="noopener"><span class="zap" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg></span><span>Pedir</span></a>
+          </div>
+        </article>
+        <article class="cartao celular" id="celular-03" data-produto="celular-03" data-tipo="Celular">
+          <div class="foto"><img data-foto src="img/celular-03-800.webp" srcset="img/celular-03-480.webp 480w, img/celular-03-800.webp 800w" sizes="(min-width: 1000px) 330px, (min-width: 600px) 300px, 74vw" width="800" height="860" alt="Celular preto de frente e de costas, com três câmeras" loading="lazy" decoding="async"></div>
+          <div class="ficha">
+            <h3 data-nome>Celular 03</h3>
+            <p data-detalhe>preto, com três câmeras</p>
+            <p class="preco" data-preco>R$ 00,00</p>
+            <a class="botao" data-zap data-msg="Olá! Quero {nome}: {detalhe}." aria-label="Pedir Celular 03 pelo WhatsApp" href="https://wa.me/?text=Ol%C3%A1!%20Quero%20Celular%2003%3A%20preto%2C%20com%20tr%C3%AAs%20c%C3%A2meras." target="_blank" rel="noopener"><span class="zap" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg></span><span>Pedir</span></a>
+          </div>
+        </article>
+        <article class="cartao celular" id="celular-04" data-produto="celular-04" data-tipo="Celular">
+          <div class="foto"><img data-foto src="img/celular-04-800.webp" srcset="img/celular-04-480.webp 480w, img/celular-04-800.webp 800w" sizes="(min-width: 1000px) 330px, (min-width: 600px) 300px, 74vw" width="800" height="860" alt="Celular prata de frente e de costas, com três câmeras" loading="lazy" decoding="async"></div>
+          <div class="ficha">
+            <h3 data-nome>Celular 04</h3>
+            <p data-detalhe>prata, com três câmeras</p>
+            <p class="preco" data-preco>R$ 00,00</p>
+            <a class="botao" data-zap data-msg="Olá! Quero {nome}: {detalhe}." aria-label="Pedir Celular 04 pelo WhatsApp" href="https://wa.me/?text=Ol%C3%A1!%20Quero%20Celular%2004%3A%20prata%2C%20com%20tr%C3%AAs%20c%C3%A2meras." target="_blank" rel="noopener"><span class="zap" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg></span><span>Pedir</span></a>
+          </div>
+        </article>
+        <article class="cartao celular" id="celular-05" data-produto="celular-05" data-tipo="Celular">
+          <div class="foto"><img data-foto src="img/celular-05-800.webp" srcset="img/celular-05-480.webp 480w, img/celular-05-800.webp 800w" sizes="(min-width: 1000px) 330px, (min-width: 600px) 300px, 74vw" width="800" height="860" alt="Celular verde de frente e de costas, com duas câmeras" loading="lazy" decoding="async"></div>
+          <div class="ficha">
+            <h3 data-nome>Celular 05</h3>
+            <p data-detalhe>verde, com duas câmeras</p>
+            <p class="preco" data-preco>R$ 00,00</p>
+            <a class="botao" data-zap data-msg="Olá! Quero {nome}: {detalhe}." aria-label="Pedir Celular 05 pelo WhatsApp" href="https://wa.me/?text=Ol%C3%A1!%20Quero%20Celular%2005%3A%20verde%2C%20com%20duas%20c%C3%A2meras." target="_blank" rel="noopener"><span class="zap" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg></span><span>Pedir</span></a>
+          </div>
+        </article>
+        <article class="cartao celular" id="celular-06" data-produto="celular-06" data-tipo="Celular">
+          <div class="foto"><img data-foto src="img/celular-06-800.webp" srcset="img/celular-06-480.webp 480w, img/celular-06-800.webp 800w" sizes="(min-width: 1000px) 330px, (min-width: 600px) 300px, 74vw" width="800" height="860" alt="Celular lilás de frente e de costas, com três câmeras" loading="lazy" decoding="async"></div>
+          <div class="ficha">
+            <h3 data-nome>Celular 06</h3>
+            <p data-detalhe>lilás, com três câmeras</p>
+            <p class="preco" data-preco>R$ 00,00</p>
+            <a class="botao" data-zap data-msg="Olá! Quero {nome}: {detalhe}." aria-label="Pedir Celular 06 pelo WhatsApp" href="https://wa.me/?text=Ol%C3%A1!%20Quero%20Celular%2006%3A%20lil%C3%A1s%2C%20com%20tr%C3%AAs%20c%C3%A2meras." target="_blank" rel="noopener"><span class="zap" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg></span><span>Pedir</span></a>
+          </div>
+        </article>
+    </div>
+    <div class="setas" aria-hidden="true"><button type="button" tabindex="-1" data-seta="-1" disabled><svg viewBox="0 0 24 24"><path d="m14.5 6-6 6 6 6"/></svg></button><button type="button" tabindex="-1" data-seta="1"><svg viewBox="0 0 24 24"><path d="m9.5 6 6 6-6 6"/></svg></button></div>
+  </section>
+
+  <section class="acessorios" id="acessorios" aria-labelledby="t-acessorios">
+    <div class="cabeca"><h2 id="t-acessorios">Acessórios. <span>Capinha, película, carregador e cabo.</span></h2></div>
+    <div class="grade" data-vitrine="Acessórios">
+        <article class="cartao acessorio" id="capinha-01" data-produto="capinha-01" data-tipo="Capinha">
+          <div class="foto"><img data-foto src="img/capinha-01-800.webp" srcset="img/capinha-01-480.webp 480w, img/capinha-01-800.webp 800w" sizes="(min-width: 1000px) 25vw, 46vw" width="800" height="800" alt="Capinha laranja vestida em um celular azul" loading="lazy" decoding="async"></div>
+          <div class="ficha">
+            <h3 data-nome>Capinha 01</h3>
+            <p data-detalhe>silicone laranja</p>
+            <p class="preco" data-preco>R$ 00,00</p>
+            <a class="botao" data-zap data-msg="Olá! Quero {nome}: {detalhe}." aria-label="Pedir Capinha 01 pelo WhatsApp" href="https://wa.me/?text=Ol%C3%A1!%20Quero%20Capinha%2001%3A%20silicone%20laranja." target="_blank" rel="noopener"><span class="zap" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg></span><span>Pedir</span></a>
+          </div>
+        </article>
+        <article class="cartao acessorio" id="pelicula-01" data-produto="pelicula-01" data-tipo="Película">
+          <div class="foto"><img data-foto src="img/pelicula-01-800.webp" srcset="img/pelicula-01-480.webp 480w, img/pelicula-01-800.webp 800w" sizes="(min-width: 1000px) 25vw, 46vw" width="800" height="800" alt="Película de vidro na frente de um celular" loading="lazy" decoding="async"></div>
+          <div class="ficha">
+            <h3 data-nome>Película 01</h3>
+            <p data-detalhe>vidro transparente</p>
+            <p class="preco" data-preco>R$ 00,00</p>
+            <a class="botao" data-zap data-msg="Olá! Quero {nome}: {detalhe}." aria-label="Pedir Película 01 pelo WhatsApp" href="https://wa.me/?text=Ol%C3%A1!%20Quero%20Pel%C3%ADcula%2001%3A%20vidro%20transparente." target="_blank" rel="noopener"><span class="zap" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg></span><span>Pedir</span></a>
+          </div>
+        </article>
+        <article class="cartao acessorio" id="carregador-01" data-produto="carregador-01" data-tipo="Carregador">
+          <div class="foto"><img data-foto src="img/carregador-01-800.webp" srcset="img/carregador-01-480.webp 480w, img/carregador-01-800.webp 800w" sizes="(min-width: 1000px) 25vw, 46vw" width="800" height="800" alt="Carregador de tomada branco com dois pinos" loading="lazy" decoding="async"></div>
+          <div class="ficha">
+            <h3 data-nome>Carregador 01</h3>
+            <p data-detalhe>branco, entrada USB-C</p>
+            <p class="preco" data-preco>R$ 00,00</p>
+            <a class="botao" data-zap data-msg="Olá! Quero {nome}: {detalhe}." aria-label="Pedir Carregador 01 pelo WhatsApp" href="https://wa.me/?text=Ol%C3%A1!%20Quero%20Carregador%2001%3A%20branco%2C%20entrada%20USB-C." target="_blank" rel="noopener"><span class="zap" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg></span><span>Pedir</span></a>
+          </div>
+        </article>
+        <article class="cartao acessorio" id="cabo-01" data-produto="cabo-01" data-tipo="Cabo">
+          <div class="foto"><img data-foto src="img/cabo-01-800.webp" srcset="img/cabo-01-480.webp 480w, img/cabo-01-800.webp 800w" sizes="(min-width: 1000px) 25vw, 46vw" width="800" height="800" alt="Cabo branco enrolado, com duas pontas USB-C" loading="lazy" decoding="async"></div>
+          <div class="ficha">
+            <h3 data-nome>Cabo 01</h3>
+            <p data-detalhe>branco, USB-C nas duas pontas</p>
+            <p class="preco" data-preco>R$ 00,00</p>
+            <a class="botao" data-zap data-msg="Olá! Quero {nome}: {detalhe}." aria-label="Pedir Cabo 01 pelo WhatsApp" href="https://wa.me/?text=Ol%C3%A1!%20Quero%20Cabo%2001%3A%20branco%2C%20USB-C%20nas%20duas%20pontas." target="_blank" rel="noopener"><span class="zap" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg></span><span>Pedir</span></a>
+          </div>
+        </article>
+    </div>
+  </section>
+
+  <section class="conserto escuro" id="conserto" aria-labelledby="t-conserto">
+    <div class="abre">
+      <div class="palco">
+        <canvas class="cena" data-cena="conserto" aria-hidden="true"></canvas>
+        <img class="reserva" src="img/aberto.webp" width="900" height="1200" alt="" loading="lazy" decoding="async">
+        <div class="cabeca"><h2 id="t-conserto">Conserto. <span>Troca de tela e de bateria.</span></h2></div>
+        <p class="aponta" data-ponto="tela" aria-hidden="true">Tela</p>
+        <p class="aponta" data-ponto="bateria" aria-hidden="true">Bateria</p>
+      </div>
+    </div>
+    <div class="grade dois" data-vitrine="Conserto">
+        <article class="cartao servico" id="troca-de-tela" data-produto="troca-de-tela" data-tipo="Conserto">
+          <div class="foto"><img data-foto src="img/troca-de-tela-800.webp" srcset="img/troca-de-tela-480.webp 480w, img/troca-de-tela-800.webp 800w" sizes="(min-width: 1000px) 480px, 46vw" width="800" height="800" alt="Tela separada do corpo do celular" loading="lazy" decoding="async"></div>
+          <div class="ficha">
+            <h3 data-nome>Troca de tela</h3>
+            <p data-detalhe>tela trincada ou sem imagem</p>
+            <p class="preco" data-preco>R$ 00,00</p>
+            <a class="botao" data-zap data-msg="Olá! Preciso de {nome}: {detalhe}." aria-label="Chamar sobre Troca de tela pelo WhatsApp" href="https://wa.me/?text=Ol%C3%A1!%20Preciso%20de%20Troca%20de%20tela%3A%20tela%20trincada%20ou%20sem%20imagem." target="_blank" rel="noopener"><span class="zap" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg></span><span>Chamar</span></a>
+          </div>
+        </article>
+        <article class="cartao servico" id="troca-de-bateria" data-produto="troca-de-bateria" data-tipo="Conserto">
+          <div class="foto"><img data-foto src="img/troca-de-bateria-800.webp" srcset="img/troca-de-bateria-480.webp 480w, img/troca-de-bateria-800.webp 800w" sizes="(min-width: 1000px) 480px, 46vw" width="800" height="800" alt="Celular aberto com a bateria à mostra" loading="lazy" decoding="async"></div>
+          <div class="ficha">
+            <h3 data-nome>Troca de bateria</h3>
+            <p data-detalhe>bateria que acaba rápido</p>
+            <p class="preco" data-preco>R$ 00,00</p>
+            <a class="botao" data-zap data-msg="Olá! Preciso de {nome}: {detalhe}." aria-label="Chamar sobre Troca de bateria pelo WhatsApp" href="https://wa.me/?text=Ol%C3%A1!%20Preciso%20de%20Troca%20de%20bateria%3A%20bateria%20que%20acaba%20r%C3%A1pido." target="_blank" rel="noopener"><span class="zap" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg></span><span>Chamar</span></a>
+          </div>
+        </article>
+    </div>
+  </section>
+
+  <section class="local" id="localizacao" aria-labelledby="t-local">
+    <h2 id="t-local">Localização.</h2>
+    <a class="botao grande mapa" href="https://www.google.com/maps" target="_blank" rel="noopener"><span class="pino" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="#EA4335" d="M12 1.5c-4.14 0-7.5 3.3-7.5 7.38C4.5 14.4 12 22.5 12 22.5s7.5-8.1 7.5-13.62C19.5 4.8 16.14 1.5 12 1.5z"/><circle cx="12" cy="8.9" r="2.75" fill="#A50E0E"/></svg></span><span>Abrir no Google Maps</span></a>
+  </section>
+</main>
+
+<footer class="rodape">
+  <p class="rodape-marca">LP Celulares</p>
+  <nav aria-label="Rodapé"><a href="#localizacao">Localização</a><a href="gerencia.html">Área da loja</a></nav>
+  <p>© 2026 LP Celulares</p>
+</footer>
+
+<a class="fixo" data-zap="Conversa" href="https://wa.me/?text=Ol%C3%A1!%20Vi%20o%20site%20e%20quero%20falar%20com%20a%20loja." target="_blank" rel="noopener" aria-label="Chamar no WhatsApp"><span class="zap" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg></span></a>
+</body>
+</html>

@@ -1,0 +1,25 @@
+:root {
+  --letra: -apple-system, 'SF Pro Text', Inter, system-ui, sans-serif;
+  --letra-marca: -apple-system, 'SF Pro Display', Inter, system-ui, sans-serif;
+  --marca: #1D1D1F;
+  --marca-tinta: #F5F5F7;
+  --marca-no-claro: #1D1D1F;
+  --luz: #F5F5F7;
+  --luz-tinta: #1D1D1F;
+  --acao: #0066CC;
+  --acao-tinta: #FFFFFF;
+  --fundo: #F5F5F7;
+  --papel: #FFFFFF;
+  --tinta: #1D1D1F;
+  --tinta-2: #5F5F64;
+  --linha: #E1E1E6;
+  --linha-f: #86868B;
+  --ruim: #B3261E;
+  --barra: #0071E3;
+  --barra-fraca: #A9CDF2;
+  --realce: #D6E8FB;
+  --realce-tinta: #1D1D1F;
+  --foco: #0066CC;
+  --raio: 14px;
+  --raio-g: 20px;
+}

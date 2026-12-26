@@ -1,6 +1,6 @@
 # LPs demonstrativas
 
-São seis sites de exemplo que a Nuvrix Group usa para mostrar a donos de loja como o site deles pode ficar.
+São sete sites de exemplo que a Nuvrix Group usa para mostrar a donos de loja como o site deles pode ficar.
 
 Cada um tem a página que o cliente vê e a área da loja, onde o gerente muda preço, foto e produto.
 
@@ -10,6 +10,7 @@ Cada um tem a página que o cliente vê e a área da loja, onde o gerente muda p
 - LP Beleza: [site](https://nuvrix-group.github.io/lps-demonstrativos/lp-beleza/) e [área da loja](https://nuvrix-group.github.io/lps-demonstrativos/lp-beleza/gerencia.html)
 - LP Farmácia: [site](https://nuvrix-group.github.io/lps-demonstrativos/lp-farmacia/) e [área da loja](https://nuvrix-group.github.io/lps-demonstrativos/lp-farmacia/gerencia.html)
 - LP Pet Shop: [site](https://nuvrix-group.github.io/lps-demonstrativos/lp-pet-shop/) e [área da loja](https://nuvrix-group.github.io/lps-demonstrativos/lp-pet-shop/gerencia.html)
+- LP Celulares: [site](https://nuvrix-group.github.io/lps-demonstrativos/lp-celulares/) e [área da loja](https://nuvrix-group.github.io/lps-demonstrativos/lp-celulares/gerencia.html)
 
 O funcionário também entra na área da loja, mas só responde clientes e cuida dos produtos. Preço é com o gerente.
 

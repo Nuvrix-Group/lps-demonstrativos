@@ -1,0 +1,144 @@
+/* © 2026 Nuvrix Group. Uso reservado: veja a LICENSE. */
+/* LP Celulares: preto na abertura e no conserto, cinza-claro na vitrine. O celular em 3D segue a rolagem. */
+:root {
+  --preto: #000; --tinta: #1D1D1F; --cinza: #6E6E73; --fundo: #F5F5F7; --papel: #FFF; --noite: #1C1C1E;
+  --claro: #F5F5F7; --cinza-claro: #A1A1A6;
+  --letra: -apple-system, "SF Pro Display", Inter, system-ui, sans-serif;
+  --margem: max(22px, (100vw - 1260px) / 2);
+  --topo: 48px;
+  --sai: cubic-bezier(.23, 1, .32, 1);
+}
+@media (min-width: 700px) { :root { --margem: max(44px, (100vw - 1260px) / 2); } }
+*, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: var(--topo); }
+body { margin: 0; background: var(--papel); color: var(--tinta); font: 400 1.0625rem/1.41 var(--letra); font-optical-sizing: auto; letter-spacing: -.011em; -webkit-font-smoothing: antialiased; }
+h1, h2, h3, p { margin: 0; min-width: 0; }
+h1, h2, h3 { font-weight: 600; text-wrap: balance; }
+h2 { font-size: clamp(1.75rem, 1.2rem + 2.3vw, 3rem); line-height: 1.1; letter-spacing: -.018em; }
+h2 span { color: var(--cinza); }
+img, svg, canvas { display: block; }
+a { color: inherit; }
+.escuro { background: var(--preto); color: var(--claro); }
+.escuro h2 span { color: var(--cinza-claro); }
+:focus-visible { outline: 3px solid #0071E3; outline-offset: 3px; }
+.escuro :focus-visible, .topo[data-fundo="escuro"] :focus-visible { outline-color: #2997FF; }
+.pular { position: absolute; left: 8px; top: -80px; z-index: 30; padding: 12px 18px; border-radius: 12px; background: var(--tinta); color: #fff; }
+.pular:focus { top: 8px; }
+
+/* WhatsApp: logo oficial branco no círculo verde, igual em todo botão */
+.zap { display: grid; place-items: center; flex: none; width: 32px; height: 32px; border-radius: 50%; background: #25D366; }
+.zap svg { width: 62%; height: 62%; }
+.botao { display: inline-flex; align-items: center; gap: 9px; min-height: 44px; padding: 6px 18px 6px 6px; border-radius: 99px; background: var(--tinta); color: #fff; font-weight: 500; line-height: 1.15; text-decoration: none; transition: transform 140ms var(--sai), background-color 160ms; }
+.botao.claro, .escuro .botao { background: var(--claro); color: var(--tinta); }
+.botao.grande { min-height: 52px; padding: 7px 22px 7px 7px; gap: 11px; }
+.botao.grande .zap { width: 38px; height: 38px; }
+.botao:active, .fixo:active { transform: scale(.97); }
+.fixo { position: fixed; right: max(16px, env(safe-area-inset-right)); bottom: max(16px, env(safe-area-inset-bottom)); z-index: 15; border-radius: 50%; box-shadow: 0 6px 20px #0000003d; transition: transform 140ms var(--sai); }
+.fixo .zap { width: 58px; height: 58px; }
+@media (hover: hover) and (pointer: fine) {
+  .botao:hover { background: #3A3A3D; } .botao.claro:hover, .escuro .botao:hover { background: #fff; }
+  .topo nav a:hover, .rodape a:hover { color: var(--realce); }
+}
+
+/* ---------- topo ---------- */
+.topo { --realce: #fff; position: sticky; top: 0; z-index: 12; display: flex; align-items: center; justify-content: space-between; height: var(--topo); padding: 0 var(--margem); color: #E8E8ED; background: rgb(18 18 19 / .72); -webkit-backdrop-filter: saturate(180%) blur(20px); backdrop-filter: saturate(180%) blur(20px); transition: background-color 280ms, color 280ms; }
+.topo[data-fundo="claro"] { --realce: #000; color: var(--tinta); background: rgb(250 250 252 / .8); }
+.topo a { display: inline-flex; align-items: center; min-height: 44px; font-size: .875rem; text-decoration: none; white-space: nowrap; transition: color 160ms; }
+.marca { width: 44px; margin-left: -10px; justify-content: center; }
+.marca svg { width: 25px; height: 25px; }
+.topo nav { display: flex; gap: clamp(16px, 5vw, 38px); }
+@media (max-width: 479px) { .topo .so-largo { display: none; } }
+@media (prefers-reduced-transparency: reduce) { .topo { background: #121213; backdrop-filter: none; } .topo[data-fundo="claro"] { background: #FAFAFC; } }
+
+/* ---------- abertura ---------- */
+.abertura { margin-top: calc(-1 * var(--topo)); }
+.palco { position: relative; height: 100svh; min-height: 480px; overflow: hidden; }
+.cena { position: absolute; inset: 0; width: 100%; height: 100%; }
+.reserva { display: none; }
+.com-3d .abertura { height: 440svh; }
+.com-3d .abertura .palco, .com-3d .abre .palco { position: sticky; top: 0; }
+.com-3d [data-cena="abertura"] { touch-action: pan-y pinch-zoom; cursor: grab; }
+.com-3d [data-cena="abertura"].pegou { cursor: grabbing; }
+.nome { position: absolute; inset: calc(var(--topo) + clamp(14px, 4.6svh, 60px)) var(--margem) auto; display: grid; justify-items: center; text-align: center; pointer-events: none; }
+.nome > * { pointer-events: auto; }
+h1 { font-size: clamp(2.9rem, min(1.5rem + 5.4vw, 15svh), 6rem); line-height: 1.04; letter-spacing: -.028em; }
+.nome p { max-width: 40em; margin: 8px 0 18px; font-size: clamp(1.125rem, 1rem + .5vw, 1.5rem); line-height: 1.28; color: var(--claro); text-wrap: balance; }
+.fala { position: absolute; inset: calc(var(--topo) + 7svh) var(--margem) auto; text-align: center; font-size: clamp(2rem, 1rem + 4.4vw, 4.5rem); font-weight: 600; line-height: 1.06; letter-spacing: -.024em; pointer-events: none; visibility: hidden; }
+.com-mouse { display: none; }
+@media (hover: hover) and (pointer: fine) { .com-dedo { display: none; } .com-mouse { display: inline; } }
+@media (min-aspect-ratio: 1/1) { .fala { inset: auto auto auto var(--margem); top: 50%; translate: 0 -50%; width: min(38vw, 9em); text-align: left; } }
+/* sem 3D (ou sem JavaScript): imagem parada, nada preso à rolagem */
+html:not(.js) .reserva, .sem-3d .reserva { display: block; position: absolute; left: 50%; translate: -50% 0; width: auto; height: auto; max-width: none; }
+html:not(.js) .abertura .reserva, .sem-3d .abertura .reserva { top: max(41%, calc(var(--fim, 0px) + 1svh)); height: 92%; }
+.calmo .abertura { height: auto; }
+
+/* ---------- cartões ---------- */
+.cabeca { padding: 0 var(--margem); }
+.celulares, .acessorios { padding: clamp(64px, 9vw, 120px) 0 clamp(56px, 8vw, 110px); }
+.celulares { background: var(--fundo); }
+.cartao { display: flex; flex-direction: column; border-radius: 24px; background: var(--papel); overflow: hidden; }
+.foto { padding: 18px 14px 0; }
+.foto img { width: 100%; height: auto; }
+.ficha { flex: 1; display: flex; flex-direction: column; align-items: flex-start; padding: 16px 20px 22px; }
+.ficha h3 { font-size: 1.3125rem; line-height: 1.19; letter-spacing: -.012em; }
+.ficha p { margin-top: 4px; color: var(--cinza); }
+.ficha p[data-detalhe]::first-letter { text-transform: uppercase; }
+.ficha .preco { margin-top: auto; padding: 12px 0 14px; color: inherit; font-weight: 600; font-variant-numeric: tabular-nums; }
+.foto img.foto-da-loja { aspect-ratio: 1; object-fit: cover; border-radius: 14px; }
+.galeria { --vao: 14px; display: flex; gap: var(--vao); padding: clamp(24px, 3vw, 44px) var(--margem) 6px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: var(--margem); scrollbar-width: none; overscroll-behavior-x: contain; }
+.galeria::-webkit-scrollbar { display: none; }
+.galeria:focus-visible { outline-offset: -4px; }
+.celular { flex: 0 0 min(74vw, 300px); scroll-snap-align: start; }
+@media (min-width: 700px) { .galeria { --vao: 20px; } .celular { flex-basis: clamp(300px, 26vw, 344px); } .foto { padding: 26px 26px 0; } .ficha { padding: 20px 28px 28px; } .cartao { border-radius: 28px; } }
+.setas { display: none; justify-content: flex-end; gap: 14px; padding: 18px var(--margem) 0; }
+@media (hover: hover) and (pointer: fine) { .setas { display: flex; } }
+.setas button { display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 0; border-radius: 50%; background: #E1E1E6; color: #3F3F44; cursor: pointer; transition: opacity 200ms, transform 140ms var(--sai), background-color 160ms; }
+.setas button:hover { background: #D5D5DB; } .setas button:active { transform: scale(.94); } .setas button:disabled { opacity: .45; cursor: default; }
+.setas svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.grade { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; padding: clamp(24px, 3vw, 44px) max(16px, var(--margem) - 6px) 0; }
+.acessorio { background: var(--fundo); }
+.acessorio .ficha, .servico .ficha { padding: 12px 14px 16px; }
+.acessorio .ficha p, .servico .ficha p { font-size: 1rem; line-height: 1.3; }
+.acessorio .preco, .servico .preco { font-size: 1.0625rem !important; }
+@media (min-width: 700px) { .grade { gap: 20px; padding-inline: var(--margem); } .acessorio .ficha, .servico .ficha { padding: 16px 24px 26px; } }
+@media (min-width: 1000px) { .grade:not(.dois) { grid-template-columns: repeat(4, 1fr); } }
+
+/* ---------- conserto: o celular abre ---------- */
+.conserto { padding-bottom: clamp(72px, 10vw, 140px); }
+.com-3d .abre { height: 270svh; }
+.abre .cabeca { position: relative; padding-top: calc(var(--topo) + clamp(20px, 6svh, 72px)); text-align: center; pointer-events: none; }
+@media (max-width: 899px) { .abre h2 span { display: block; } }
+html:not(.js) .abre .reserva, .sem-3d .abre .reserva, .sem-aberto .abre .reserva { display: block; position: absolute; left: 50%; top: 24%; translate: -50% 0; width: auto; height: 72%; max-width: none; }
+.sem-aberto .abre { height: auto; }
+.sem-aberto .aponta, .sem-3d .aponta { display: none; }
+.aponta { position: absolute; left: 0; top: 0; translate: 0 -50%; padding-left: calc(var(--fio) + 10px); --fio: clamp(18px, 5vw, 90px); font-weight: 600; font-size: clamp(1.0625rem, .9rem + .7vw, 1.5rem); line-height: 1; white-space: nowrap; opacity: 0; pointer-events: none; }
+.aponta::before { content: ""; position: absolute; left: 0; top: 50%; width: var(--fio); height: 1px; background: currentColor; opacity: .7; }
+.aponta::after { content: ""; position: absolute; left: -3px; top: calc(50% - 3px); width: 7px; height: 7px; border-radius: 50%; background: currentColor; }
+.aponta[data-ponto="bateria"] { --fio: 19svh; }
+/* no aparelho em pé a segunda etiqueta desce, para não cair em cima da peça */
+@media (max-aspect-ratio: 1/1) {
+  .aponta[data-ponto="bateria"] { padding: calc(var(--fio) + 6px) 0 0; --fio: 19.5svh; translate: none; text-indent: -1.6em; }
+  .aponta[data-ponto="bateria"]::before { left: 0; top: 0; width: 1px; height: var(--fio); }
+  .aponta[data-ponto="bateria"]::after { top: -3px; }
+}
+.servico { background: var(--noite); }
+.servico .ficha p:not(.preco) { color: var(--cinza-claro); }
+.dois { max-width: 900px; margin-inline: auto; }
+.calmo .abre { height: auto; }
+
+/* ---------- localização e rodapé ---------- */
+.local { display: grid; justify-items: center; gap: 22px; padding: clamp(80px, 11vw, 150px) var(--margem); background: var(--fundo); text-align: center; }
+.pino { display: grid; place-items: center; width: 38px; height: 38px; border-radius: 50%; background: #fff; }
+.pino svg { width: 23px; height: 23px; }
+.rodape { --realce: var(--tinta); display: flex; flex-wrap: wrap; align-items: center; gap: 4px 28px; padding: 20px var(--margem) 96px; border-top: 1px solid #D2D2D7; background: var(--fundo); color: var(--cinza); font-size: .875rem; }
+.rodape-marca { color: var(--tinta); font-weight: 600; }
+.rodape nav { display: flex; gap: 24px; }
+.rodape a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; }
+@media (min-width: 900px) { .rodape { padding-block: 26px; padding-right: 110px; } .rodape nav { margin-right: auto; } }
+@media (max-width: 899px) { .rodape-marca { flex: 1 1 100%; } }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration: 1ms !important; } }
+
+/* aviso que a gerência liga na área da loja */
+.aviso-loja { position: relative; z-index: 13; margin: 0; padding: 11px 16px; text-align: center; font-size: 1rem; background: #0071E3; color: #fff; }
