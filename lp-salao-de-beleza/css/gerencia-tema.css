@@ -1,0 +1,31 @@
+/* © 2026 Nuvrix Group. Uso reservado: veja a LICENSE. */
+:root {
+  --letra: 'Instrument Sans', system-ui, sans-serif;
+  --letra-marca: 'Elsie Swash Caps', Didot, Georgia, serif;
+  --peso-marca: 900;
+  --marca: #1C2914;
+  --marca-tinta: #FFFFFF;
+  --marca-no-claro: #1C2914;
+  --luz: #C5CF74;
+  --luz-tinta: #1C2914;
+  --acao: #A63C12;
+  --acao-tinta: #FFFFFF;
+  --fundo: #EFF2E0;
+  --papel: #FFFFFF;
+  --tinta: #1C2914;
+  --tinta-2: #566048;
+  --linha: #DBE0C8;
+  --linha-f: #7F8970;
+  --ruim: #9E1420;
+  --barra: #1C2914;
+  --barra-fraca: #C3CBB2;
+  --realce: #DCE39C;
+  --realce-tinta: #1C2914;
+  --foco: #A63C12;
+  --raio: 8px;
+  --raio-g: 12px;
+}
+/* a ferramenta aparece inteira na miniatura */
+:root .item img, :root .foto img { object-fit: contain; padding: 2px; }
+/* o nome é comprido: menor no celular, para "Ver o site" caber numa linha */
+@media (max-width: 699px) { :root .topo .logo { font-size: clamp(.875rem, 3.9vw, 1.5rem); } }
