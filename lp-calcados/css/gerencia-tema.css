@@ -1,0 +1,29 @@
+/* © 2026 Nuvrix Group. Uso reservado: veja a LICENSE. */
+:root {
+  --letra: 'Hanken Grotesk', system-ui, sans-serif;
+  --letra-marca: 'Anybody', 'Arial Black', Impact, sans-serif;
+  --peso-marca: 900;
+  --marca: #24262B;
+  --marca-tinta: #FFFFFF;
+  --marca-no-claro: #24262B;
+  --luz: #FF6A5C;
+  --luz-tinta: #24262B;
+  --acao: #C9261D;
+  --acao-tinta: #FFFFFF;
+  --fundo: #ECECEA;
+  --papel: #FFFFFF;
+  --tinta: #24262B;
+  --tinta-2: #5B5E66;
+  --linha: #DCDCD8;
+  --linha-f: #83858C;
+  --ruim: #9E1420;
+  --barra: #24262B;
+  --barra-fraca: #BFC0C4;
+  --realce: #F6D9A8;
+  --realce-tinta: #24262B;
+  --foco: #0B6E69;
+  --raio: 4px;
+  --raio-g: 6px;
+}
+/* a foto do calçado é deitada: a miniatura mostra ele inteiro */
+.item img, .foto img { object-fit: contain; padding: 3px; }
