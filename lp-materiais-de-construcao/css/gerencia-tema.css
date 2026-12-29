@@ -1,0 +1,32 @@
+:root {
+  --letra: 'Barlow', system-ui, sans-serif;
+  --letra-marca: 'Hepta Slab', 'Rockwell', serif;
+  --peso-marca: 900;
+  --marca: #1D1712;
+  --marca-tinta: #F4EDE0;
+  --marca-no-claro: #1D1712;
+  --luz: #FFC93C;
+  --luz-tinta: #1D1712;
+  --acao: #17559F;
+  --acao-tinta: #FFFFFF;
+  --fundo: #F4EDE0;
+  --papel: #FFFFFF;
+  --tinta: #1D1712;
+  --tinta-2: #635A50;
+  --linha: #E3DACB;
+  --linha-f: #8E8475;
+  --ruim: #A8181F;
+  --barra: #AD4123;
+  --barra-fraca: #E3B7A6;
+  --realce: #FFE08F;
+  --realce-tinta: #1D1712;
+  --foco: #17559F;
+  --raio: 5px;
+  --raio-g: 7px;
+}
+/* nome comprido: no celular ele ganha uma linha só para ele */
+.entrar p.logo { font-size: min(3.5rem, 10vw); }
+@media (max-width: 619px) {
+  header.topo { flex-wrap: wrap; row-gap: 0; }
+  .topo p.logo { flex: 1 1 100%; padding-top: 6px; }
+}

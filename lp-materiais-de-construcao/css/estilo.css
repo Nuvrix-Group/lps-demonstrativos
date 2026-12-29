@@ -1,0 +1,182 @@
+/* © 2026 Nuvrix Group. Uso reservado: veja a LICENSE. */
+:root {
+  --letra: 'Barlow', system-ui, sans-serif;
+  --titulo: 'Hepta Slab', 'Rockwell', serif;
+  --mao: 'Covered By Your Grace', cursive;
+  --amarelo: #FFC93C;
+  --tinta: #1D1712;
+  --barro: #AD4123;
+  --azul: #17559F;
+  --verde: #4DB3A2;
+  --cal: #F4EDE0;
+  --massa: #BDB6A9;
+  --noite: #121A3E;
+  --sai: cubic-bezier(.22, 1, .36, 1);
+  --margem: clamp(16px, 4.2vw, 64px);
+}
+*, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: 16px; }
+body { margin: 0; background: var(--amarelo); color: var(--tinta); font: 500 1.0625rem/1.35 var(--letra); -webkit-font-smoothing: antialiased; }
+h1, h2, h3, p, ul { margin: 0; min-width: 0; }
+h1, h2, h3, .etapa b { font-family: var(--titulo); font-weight: 900; line-height: .98; letter-spacing: -.01em; }
+h2 { font-size: clamp(min(2.75rem, 12vw), 11.6vw, 8rem); }
+img, svg { display: block; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--tinta); outline-offset: 3px; box-shadow: 0 0 0 3px #fff; }
+.pular { position: absolute; left: 8px; top: -80px; z-index: 20; padding: 12px 18px; background: var(--tinta); color: #fff; }
+.pular:not(:focus) { transform: translateY(-200%); }
+.pular:focus { top: 8px; }
+
+/* WhatsApp: logo oficial branco no círculo verde, igual em todo botão */
+.zap { display: grid; place-items: center; flex: none; width: 32px; height: 32px; border-radius: 50%; background: #25D366; }
+.zap svg { width: 62%; height: 62%; }
+.botao { display: inline-flex; align-items: center; gap: 9px; min-height: 44px; padding: 6px 18px 6px 6px; border-radius: 99px; background: var(--tinta); color: #fff; font-weight: 700; line-height: 1.1; text-decoration: none; transition: transform 140ms var(--sai); }
+.botao:active, .fixo:active, .mapa:active, .etapa a:active { transform: scale(.97); }
+.botao.grande { min-height: 54px; padding: 7px 24px 7px 7px; gap: 11px; font-size: 1.125rem; }
+.botao.grande .zap { width: 40px; height: 40px; }
+.fixo { position: fixed; right: max(16px, env(safe-area-inset-right)); bottom: max(16px, env(safe-area-inset-bottom)); z-index: 10; border-radius: 50%; box-shadow: 0 0 0 3px #fff, 0 5px 16px #0000004d; transition: transform 140ms var(--sai); }
+.fixo .zap { width: 60px; height: 60px; }
+.fixo:focus-visible { box-shadow: 0 0 0 3px #fff, 0 0 0 9px #fff; }
+@media (max-width: 359px) { .botao.grande { padding-right: 14px; gap: 8px; font-size: 1rem; } .fixo .zap { width: 52px; height: 52px; } }
+
+/* ---------- topo e abertura ---------- */
+.topo { position: absolute; z-index: 5; inset: 0 0 auto; display: flex; align-items: center; justify-content: space-between; min-height: 60px; padding: 0 var(--margem); }
+.topo a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; font-weight: 700; }
+.marca svg { width: 34px; height: 34px; }
+.topo nav { display: flex; flex-wrap: wrap; justify-content: flex-end; min-width: 0; gap: 0 clamp(14px, 4.4vw, 36px); }
+.topo nav a { white-space: nowrap; }
+@media (min-width: 340px) { .topo .marca { min-width: 44px; } }
+@media (max-width: 374px) { .topo nav { gap: 0 10px; } }
+@media (max-width: 339px) { .topo { padding-inline: 12px; } .topo nav { gap: 0 8px; } .topo nav a { font-size: 1rem; } }
+.abertura { position: relative; }
+.palco { position: relative; height: 100svh; min-height: 560px; overflow: clip; background: var(--amarelo); }
+.com-3d .abertura { height: 460svh; }
+.com-3d .palco { position: sticky; top: 0; min-height: 0; }
+.casa, .reserva { position: absolute; inset: 0; width: 100%; height: 100%; }
+.casa { opacity: 0; touch-action: pan-y pinch-zoom; cursor: grab; transition: opacity 260ms; }
+.pronto .casa { opacity: 1; }
+.casa.pegou { cursor: grabbing; }
+/* o terreno vazio aparece junto com o texto e some quando a casa 3D assume, no mesmo lugar */
+.chao { display: none; position: absolute; left: 50%; top: var(--meio, calc(53.5svh - 36px + min(10.2vw, 3.5rem))); width: 105.16vw; height: auto; max-width: none; translate: -51.61% -16.96%; }
+.com-3d .chao { display: block; }
+.pronto .chao { visibility: hidden; transition: visibility 0s 280ms; }
+.sem-3d .chao { display: none; }
+.reserva { display: none; object-fit: contain; object-position: 50% 56%; }
+html:not(.js) .reserva, .sem-3d .reserva { display: block; }
+.sem-3d .casa { visibility: hidden; }
+.nome { position: absolute; left: var(--margem); top: calc(var(--topo, 60px) + 6px); pointer-events: none; font-size: min(10.4vw, 3.6rem); margin-left: -.03em; }
+.nome span { display: block; }
+.fala { position: absolute; left: var(--margem); right: var(--margem); bottom: 24px; display: grid; justify-items: start; gap: 14px; font-size: 1.1875rem; line-height: 1.28; pointer-events: none; }
+.fala p { max-width: 19em; text-wrap: balance; }
+.fala .botao { pointer-events: auto; }
+@media (max-width: 399px) { .fala .botao { max-width: calc(100% - 68px); } }
+
+/* cada etapa da obra: o nome do material e o atalho para ele na vitrine */
+.etapa { display: none; }
+.com-3d .etapa { position: absolute; left: var(--margem); right: var(--margem); top: clamp(22px, 5svh, 48px); display: grid; justify-items: start; gap: 12px; opacity: 0; visibility: hidden; pointer-events: none; }
+.etapa b { font-size: min(11.9vw, 5.5rem); }
+.etapa i { font-style: normal; }
+.etapa span { font-size: 1.1875rem; line-height: 1.25; }
+.etapa a { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 18px; border-radius: 99px; background: var(--tinta); color: #fff; font-weight: 700; text-decoration: none; pointer-events: auto; transition: transform 140ms var(--sai); }
+.etapa.noite { color: #FFE9BF; }
+
+@media (min-width: 560px) and (min-aspect-ratio: 11/10) {
+  .nome { top: 25svh; font-size: min(4.6vw, 11.5svh); }
+  .fala { top: calc(25svh + min(4.6vw, 11.5svh) * 2 + clamp(26px, 5svh, 48px)); bottom: auto; right: auto; gap: clamp(16px, 3svh, 28px); font-size: clamp(1.125rem, 1.55vw, 1.625rem); }
+  .fala p { max-width: 17em; }
+  .com-3d .etapa { top: 50%; right: auto; gap: clamp(12px, 2.4svh, 22px); translate: 0 -50%; }
+  .etapa b { font-size: min(6.6vw, 16svh); }
+  .etapa b i { display: block; }
+  .etapa span { max-width: 13em; font-size: clamp(1.125rem, 1.55vw, 1.625rem); }
+  .chao { left: 68.5%; top: 53%; width: calc(10.643 * min(100svh / 11.88, 100vw / 16.72)); translate: -52.68% -14.96%; }
+  .reserva { left: 34%; width: 64%; }
+}
+@media (max-height: 460px) and (max-width: 559px) { .fala p { display: none; } }
+@media (max-height: 620px) and (max-aspect-ratio: 11/10) { .fala p { display: none; } .palco { min-height: 440px; } }
+
+/* ---------- vitrine: uma parede, cada produto é um bloco assentado na massa ---------- */
+.produtos { position: relative; padding: clamp(52px, 10vw, 120px) 0 clamp(16px, 3vw, 36px); background: var(--massa); }
+.produtos h2 { padding: 0 var(--margem) clamp(22px, 4.4vw, 52px); }
+.parede { --junta: clamp(8px, .9vw, 14px); display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--junta); padding: 0 var(--junta) var(--junta); }
+.produto { --fundo: var(--cal); --letras: var(--tinta); position: relative; display: grid; grid-template-rows: auto 1fr; overflow: hidden; border-radius: 5px; background: var(--fundo); color: var(--letras); scroll-margin: 12px; }
+.f-amarelo { --fundo: var(--amarelo); } .f-verde { --fundo: var(--verde); } .f-azul { --fundo: var(--azul); --letras: #fff; } .f-barro { --fundo: var(--barro); --letras: #fff; }
+.produto img { width: 100%; height: auto; aspect-ratio: 1; object-fit: contain; }
+@media (max-width: 799px) { :is(#caixa-01, #cano-01, #carrinho-01) img:not(.foto-da-loja) { transform: scale(1.2); } }
+.produto img.foto-da-loja { object-fit: cover; height: 100%; }
+.produto img.foto-da-loja + .ficha { padding-top: 14px; }
+.ficha { display: flex; flex-direction: column; align-items: flex-start; gap: 5px; padding: 0 14px 16px; }
+.ficha h3 { font-size: clamp(min(1.1875rem, 6vw), 5.5vw, 1.75rem); line-height: 1.04; }
+.ficha h3 { overflow-wrap: anywhere; hyphens: auto; hyphenate-limit-chars: 11 4 4; }
+.ficha p { line-height: 1.22; text-wrap: pretty; }
+.ficha .preco { margin-top: auto; padding-top: 4px; font-weight: 700; font-size: min(1.1875rem, 7vw); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.ficha .botao { margin-top: 5px; }
+.f-azul :focus-visible, .f-barro :focus-visible { outline-color: #fff; box-shadow: 0 0 0 3px var(--tinta); }
+
+/* no celular a parede alterna um bloco inteiro e dois meios */
+@media (max-width: 799px) {
+  .produto:nth-child(3n + 1 of :not([hidden])), .produto:nth-child(3n + 2 of :not([hidden])):nth-last-child(1 of :not([hidden])) { grid-column: 1 / -1; grid-template: 1fr / 50% 50%; align-items: stretch; }
+  .produto:nth-child(3n + 1 of :not([hidden])) img, .produto:nth-child(3n + 2 of :not([hidden])):nth-last-child(1 of :not([hidden])) img { grid-area: 1 / 2; align-self: center; }
+  .produto:nth-child(3n + 1 of :not([hidden])) .ficha, .produto:nth-child(3n + 2 of :not([hidden])):nth-last-child(1 of :not([hidden])) .ficha { grid-area: 1 / 1; justify-content: center; padding: 22px 0 22px 18px; }
+  .produto:nth-child(3n + 1 of :not([hidden])) .preco, .produto:nth-child(3n + 2 of :not([hidden])):nth-last-child(1 of :not([hidden])) .preco { margin-top: 0; }
+  .produto:nth-child(3n + 1 of :not([hidden])) h3, .produto:nth-child(3n + 2 of :not([hidden])):nth-last-child(1 of :not([hidden])) h3 { font-size: clamp(min(1.1875rem, 6vw), 6.2vw, 2.5rem); }
+}
+/* no computador, fiadas de três e de quatro: as juntas não se alinham, como numa parede de verdade */
+@media (min-width: 800px) {
+  .parede { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+  .produto { grid-column: span 3; }
+  .produto:nth-child(7n + 1 of :not([hidden])), .produto:nth-child(7n + 2 of :not([hidden])), .produto:nth-child(7n + 3 of :not([hidden])) { grid-column: span 4; }
+  /* a última fiada sempre fecha a parede */
+  .produto:nth-child(7n + 1 of :not([hidden])):nth-last-child(1 of :not([hidden])) { grid-column: 1 / -1; }
+  .produto:nth-child(7n + 1 of :not([hidden])):nth-last-child(2 of :not([hidden])), .produto:nth-child(7n + 2 of :not([hidden])):nth-last-child(1 of :not([hidden])) { grid-column: span 6; }
+  .produto:nth-child(7n + 4 of :not([hidden])):nth-last-child(1 of :not([hidden])) { grid-column: 1 / -1; }
+  .produto:nth-child(7n + 4 of :not([hidden])):nth-last-child(2 of :not([hidden])), .produto:nth-child(7n + 5 of :not([hidden])):nth-last-child(1 of :not([hidden])) { grid-column: span 6; }
+  .produto:nth-child(7n + 4 of :not([hidden])):nth-last-child(3 of :not([hidden])), .produto:nth-child(7n + 5 of :not([hidden])):nth-last-child(2 of :not([hidden])), .produto:nth-child(7n + 6 of :not([hidden])):nth-last-child(1 of :not([hidden])) { grid-column: span 4; }
+  /* sozinho na fiada: texto de um lado, foto do outro */
+  .produto:nth-child(7n + 1 of :not([hidden])):nth-last-child(1 of :not([hidden])), .produto:nth-child(7n + 4 of :not([hidden])):nth-last-child(1 of :not([hidden])) { grid-template: 1fr / 1fr 1fr; }
+  .produto:nth-child(7n + 1 of :not([hidden])):nth-last-child(1 of :not([hidden])) img, .produto:nth-child(7n + 4 of :not([hidden])):nth-last-child(1 of :not([hidden])) img { grid-area: 1 / 2; max-height: 46svh; }
+  .produto:nth-child(7n + 1 of :not([hidden])):nth-last-child(1 of :not([hidden])) .ficha, .produto:nth-child(7n + 4 of :not([hidden])):nth-last-child(1 of :not([hidden])) .ficha { grid-area: 1 / 1; justify-content: center; padding-block: 24px; }
+  .produto:nth-child(7n + 1 of :not([hidden])):nth-last-child(1 of :not([hidden])) .preco, .produto:nth-child(7n + 4 of :not([hidden])):nth-last-child(1 of :not([hidden])) .preco { margin-top: 0; }
+  .produto img { max-height: 62svh; }
+  .ficha { gap: 7px; padding: 0 clamp(16px, 1.7vw, 30px) clamp(18px, 1.9vw, 32px); }
+  .ficha h3 { font-size: clamp(1.375rem, 2.15vw, 2.5rem); }
+  .ficha p { font-size: clamp(1.0625rem, 1.2vw, 1.25rem); }
+  .ficha .preco { font-size: clamp(1.1875rem, 1.4vw, 1.5rem); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+  .produto.no-ar { opacity: 0; transform: translateY(-46px); }
+  .produto.assentou { animation: assenta 460ms var(--espera, 0ms) both; }
+  @keyframes assenta { 0% { opacity: 0; transform: translateY(-46px); animation-timing-function: cubic-bezier(.5, 0, .9, .6); } 25% { opacity: 1; } 62% { transform: translateY(0); animation-timing-function: ease-out; } 78% { transform: translateY(-5px); animation-timing-function: ease-in; } 100% { opacity: 1; transform: none; } }
+}
+
+/* ---------- lista da obra ---------- */
+.obra { display: grid; justify-items: start; gap: clamp(30px, 8vw, 56px); padding: clamp(60px, 12vw, 130px) var(--margem) clamp(48px, 10vw, 130px); background: var(--verde); overflow: clip; }
+.obra-texto { display: grid; justify-items: start; gap: 18px; }
+.obra p { max-width: 20em; font-size: clamp(1.25rem, 5vw, 1.625rem); line-height: 1.26; text-wrap: pretty; }
+.papel { position: relative; justify-self: center; width: min(100%, 430px); aspect-ratio: 900 / 1160; rotate: 2.2deg; container-type: inline-size; }
+.papel > img { position: absolute; inset: 0; width: 100%; height: 100%; }
+.lista { position: absolute; inset: 11% 8% auto 13%; padding: 0; list-style: none; font: 400 9.9cqi/1.5 var(--mao); color: #2B2622; }
+.lista span { display: inline-block; white-space: nowrap; }
+.em-branco span { clip-path: inset(-20% 100% -20% 0); }
+.papel > .lapis { inset: 0 auto auto 0; width: 62%; height: auto; margin: -8.3% 0 0 -1.2%; transform-origin: 2% 50%; transform: translate(42%, 706%) rotate(-7deg); }
+@media (min-width: 900px) { .obra { grid-template-columns: 1.1fr .9fr; align-items: center; column-gap: 5vw; } .obra-texto { gap: 28px; } .papel { width: min(100%, 470px); } .obra h2 { font-size: min(7.4vw, 8rem); } }
+
+/* ---------- localização e rodapé ---------- */
+.local { display: grid; justify-items: start; gap: clamp(24px, 4vw, 48px); padding: clamp(60px, 11vw, 140px) var(--margem); background: var(--amarelo); }
+.mapa { display: inline-flex; align-items: center; gap: 12px; min-height: 56px; padding: 7px 24px 7px 7px; border-radius: 99px; background: var(--tinta); color: #fff; font-weight: 700; font-size: 1.125rem; text-decoration: none; transition: transform 140ms var(--sai); }
+.pino-fundo { display: grid; place-items: center; width: 42px; height: 42px; border-radius: 50%; background: #fff; }
+.pino { width: 24px; height: 24px; }
+.rodape { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 32px; padding: 32px var(--margem) 100px; background: var(--tinta); color: var(--cal); }
+.rodape-marca { flex: 1 1 100%; font-family: var(--titulo); font-weight: 900; font-size: 1.375rem; line-height: 1.15; }
+.rodape nav { display: flex; flex-wrap: wrap; gap: 0 24px; }
+.rodape a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; }
+.rodape :focus-visible { outline-color: #fff; box-shadow: none; }
+@media (min-width: 900px) { .rodape { padding-block: 44px; padding-right: 110px; } .rodape-marca { flex: 1 1 auto; font-size: 1.625rem; } }
+@media (hover: hover) and (pointer: fine) { .topo nav a:hover, .rodape a:hover { text-decoration: underline; text-underline-offset: 5px; text-decoration-thickness: 2px; } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration: 1ms !important; } }
+
+/* aviso que a gerência liga na área da loja */
+.aviso-loja { position: relative; z-index: 6; margin: 0; padding: 10px 16px; text-align: center; font-size: 1rem; font-weight: 600; background: var(--tinta); color: #fff; }
+/* com o aviso ligado, a abertura desce: o botão sobe para continuar inteiro na tela */
+@media not all and (min-width: 560px) and (min-aspect-ratio: 11/10) { body:has(.aviso-loja) .fala { bottom: 90px; } }
